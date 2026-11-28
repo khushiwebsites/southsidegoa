@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Southside Goa</title>
+  <meta name="description" content="Beachfront dining with outdoor seating for sunset views and sea breezes.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;600;700;800&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+
+<!--
+  ==========================================================
+  IMAGE PLACEHOLDER MAP  (put files in /images)
+  ----------------------------------------------------------
+  home-1.jpg   Hero background (restaurant interior, bar + plant)
+  home-2.jpg   Food card 1  - Dragon Squids
+  home-3.jpg   Food card 2  - Beetroot & Chevre Mille-Feuille
+  home-4.jpg   Food card 3  - Charcuterie for Two
+  home-5.jpg   Drinks card 1 - Smooth Operator
+  home-6.jpg   Drinks card 2 - Kiss of Fire
+  home-7.jpg   Drinks card 3 - The Bitter Truth
+  home-8.jpg   About Us card image (glowing southside sign / canopy)
+  about-1.jpg  About page - dessert tarts on blue plate
+  about-2.jpg  About page - "YS" logo above bar shelves
+  contact-1.jpg "See you soon" page - bottom image (canopy ceiling + sign)
+
+  MENU PDFs: assets/menu-1.pdf = full menu ("View full menu" buttons)
+             assets/menu-2.pdf = drinks menu ("View all drinks")
+  ==========================================================
+-->
+
+<!-- ===================== HOME ===================== -->
+<main id="home">
+
+  <!-- HERO -->
+  <header class="hero">
+    <!-- IMAGE: home-1.jpg  (hero background) -->
+    <figure class="ph hero__bg" data-name="home-1.jpg">
+      <img src="images/home-1.jpg" alt="Southside restaurant interior" data-parallax>
+    </figure>
+    <div class="hero__shade"></div>
+
+    <div class="hero__content">
+      <h1 class="hero__title" aria-label="southside">
+        <span>s</span><span>o</span><span>u</span><span>t</span><span>h</span><span>s</span><span>i</span><span>d</span><span>e</span>
+      </h1>
+      <button class="pill pill--light hero__cta" data-open="contact-page" type="button">Dine with us</button>
+    </div>
+  </header>
+
+  <!-- TASTE THE SPECIAL -->
+  <section class="section section--dark" id="food">
+    <div class="wrap">
+      <h2 class="display reveal-heading">TASTE THE<br>SPECIAL!</h2>
+      <a class="pill pill--light reveal" href="assets/menu-1.pdf" target="_blank" rel="noopener" data-menu>View full menu</a>
+
+      <div class="cards">
+        <!-- IMAGE: home-2.jpg -->
+        <article class="card reveal">
+          <figure class="ph" data-name="home-2.jpg"><img src="images/home-2.jpg" alt="Dragon Squids" loading="lazy"></figure>
+          <h3 class="card__label" hidden>DRAGON SQUIDS</h3>
+        </article>
+
+        <!-- IMAGE: home-3.jpg -->
+        <article class="card reveal">
+          <figure class="ph" data-name="home-3.jpg"><img src="images/home-3.jpg" alt="Beetroot and chevre mille-feuille" loading="lazy"></figure>
+          <h3 class="card__label">BEETROOT &amp; CHÈVRE<br>MILLE-FEUILLE</h3>
+        </article>
+
+        <!-- IMAGE: home-4.jpg -->
+        <article class="card reveal">
+          <figure class="ph" data-name="home-4.jpg"><img src="images/home-4.jpg" alt="Charcuterie for two" loading="lazy" class="pos-right"></figure>
+          <h3 class="card__label" hidden>CHARCUTERIE<br>FOR TWO</h3>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GOOD VIBE, GREAT SIPS -->
+  <section class="section section--dark section--drinks" id="drinks">
+    <div class="wrap">
+      <h2 class="display reveal-heading">GOOD VIBE,<br>GREAT SIPS!</h2>
+      <a class="pill pill--light reveal" href="assets/menu-2.pdf" target="_blank" rel="noopener">View all drinks</a>
+
+      <div class="cards">
+        <!-- IMAGE: home-5.jpg (drink name is part of the photo) -->
+        <article class="card card--tall reveal">
+          <figure class="ph" data-name="home-5.jpg"><img src="images/home-5.jpg" alt="Smooth Operator cocktail" loading="lazy"></figure>
+        </article>
+
+        <!-- IMAGE: home-6.jpg -->
+        <article class="card card--tall reveal">
+          <figure class="ph" data-name="home-6.jpg"><img src="images/home-6.jpg" alt="Kiss of Fire cocktail" loading="lazy"></figure>
+        </article>
+
+        <!-- IMAGE: home-7.jpg -->
+        <article class="card card--tall reveal">
+          <figure class="ph" data-name="home-7.jpg"><img src="images/home-7.jpg" alt="The Bitter Truth cocktail" loading="lazy"></figure>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT US -->
+  <section class="section section--dark section--about" id="about">
+    <div class="wrap">
+      <h2 class="display reveal-heading">ABOUT US</h2>
+
+      <div class="about-card reveal">
+        <div class="about-card__text">
+          <h3>Welcome to Southside — where good food, great drinks and unforgettable moments come together.</h3>
+          <button class="link-btn" data-open="about-page" type="button">Read More</button>
+        </div>
+        <!-- IMAGE: home-8.jpg -->
+        <figure class="ph about-card__img" data-name="home-8.jpg">
+          <img src="images/home-8.jpg" alt="Southside sign glowing under the canopy" loading="lazy" class="pos-sign">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section section--dark section--reviews" id="reviews">
+    <div class="wrap wrap--narrow">
+      <h2 class="reviews__title reveal">REVIEWS</h2>
+
+      <blockquote class="review reveal">
+        <svg class="quote" viewBox="0 0 32 24" aria-hidden="true"><path d="M0 12C0 5 4 1 11 0l1 3C8 4 7 6 7 8c3 0 6 2 6 6s-3 6-6 6-7-3-7-8Zm18 0c0-7 4-11 11-12l1 3c-4 1-5 3-5 5 3 0 6 2 6 6s-3 6-6 6-7-3-7-8Z" transform="scale(.9)"/></svg>
+        <p>To me, consistency is a quiet form of respect — and this restaurant never fails to show it. The flavors stay balanced, the presentation thoughtful, and the service unshaken even in the busiest hours. It’s rare to find a place that maintains its standard so gracefully — and that’s exactly why I keep coming back.</p>
+        <cite>-Daniel</cite>
+      </blockquote>
+
+      <blockquote class="review reveal">
+        <svg class="quote" viewBox="0 0 32 24" aria-hidden="true"><path d="M0 12C0 5 4 1 11 0l1 3C8 4 7 6 7 8c3 0 6 2 6 6s-3 6-6 6-7-3-7-8Zm18 0c0-7 4-11 11-12l1 3c-4 1-5 3-5 5 3 0 6 2 6 6s-3 6-6 6-7-3-7-8Z" transform="scale(.9)"/></svg>
+        <p>Had a great time with family and friends, food was top notch. Vibes were great, loved the ambience and staff was kind.</p>
+        <cite>-Tani</cite>
+      </blockquote>
+
+      
+
+      <blockquote class="review reveal">
+        <svg class="quote" viewBox="0 0 32 24" aria-hidden="true"><path d="M0 12C0 5 4 1 11 0l1 3C8 4 7 6 7 8c3 0 6 2 6 6s-3 6-6 6-7-3-7-8Zm18 0c0-7 4-11 11-12l1 3c-4 1-5 3-5 5 3 0 6 2 6 6s-3 6-6 6-7-3-7-8Z" transform="scale(.9)"/></svg>
+        <p>Lovely place with great food, attentive service, and a beautiful ambience. Being right by the beach makes it feel extra special!</p>
+        <cite>-Ria</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <a href="#" data-placeholder>Terms &amp; Support</a>
+    <a href="#" data-placeholder>Privacy Policy</a>
+  </footer>
+</main>
+
+
+<!-- ===================== ABOUT PAGE (overlay) ===================== -->
+<section class="page page--about" id="about-page" aria-hidden="true" role="dialog" aria-label="About Southside">
+  <div class="page__inner">
+    <button class="back" data-close type="button">Go back</button>
+
+    <h2 class="about-title">southside</h2>
+    <div class="about-copy">
+      <p>Located at Trinity Beach, Benaulim, South Goa, Southside is a restaurant and pub created for people who love good food, refreshing cocktails, great music and even better company.</p>
+      <p>Whether you’re joining us for a relaxed afternoon, sundowners with friends, a delicious dinner or a lively evening with live music, there’s always something happening at Southside.</p>
+      <p>Come for the food. Stay for the vibe. Leave with memories.</p>
+      <p>Southside Goa — Good Food. Great Drinks. Good Times.</p>
+    </div>
+
+    <div class="about-gallery">
+      <!-- IMAGE: about-1.jpg -->
+      <figure class="ph" data-name="about-1.jpg"><img src="images/about-1.jpg" alt="Dessert tarts with cranberry gelée" loading="lazy"></figure>
+      <!-- IMAGE: about-2.jpg -->
+      <figure class="ph" data-name="about-2.jpg"><img src="images/about-2.jpg" alt="Southside logo above the bar" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== CONTACT PAGE (overlay) ===================== -->
+<section class="page page--contact" id="contact-page" aria-hidden="true" role="dialog" aria-label="Visit Southside">
+  <div class="page__inner">
+    <button class="back back--light" data-close type="button">Go back</button>
+
+    <div class="contact-card">
+      <h2>SEE YOU<br>SOON</h2>
+      <a class="pill pill--dark" href="assets/menu-1.pdf" target="_blank" rel="noopener" data-menu>VIEW FULL MENU</a>
+
+      <div class="star" aria-hidden="true">✻</div>
+
+      <h3>VISIT US</h3>
+      <p>Trinity/ Waddi Beach, Benaulim, Goa</p>
+
+      <h3>HOURS</h3>
+      <p class="hours">MONDAY CLOSED<br>TUES TO SUNDAY: 5PM TO 1AM</p>
+
+      <div class="star" aria-hidden="true">✻</div>
+
+      <h3>CALL US FOR RESERVATIONS</h3>
+      <p><a href="tel:+9109960096945" class="underline">099600 96945</a></p>
+
+      <h3>FOLLOW US ON OUR SOCIALS</h3>
+      <p><a href="https://instagram.com/southside.goa" target="_blank" rel="noopener">@southside.goa<br>On Instagram</a></p>
+    </div>
+
+    <!-- IMAGE: contact-1.jpg -->
+    <figure class="ph contact-img" data-name="contact-1.jpg">
+      <img src="images/contact-1.jpg" alt="Southside canopy ceiling and sign" loading="lazy" class="pos-sign">
+    </figure>
+  </div>
+</section>
+
+<script src="js/main.js"></script>
+</body>
+</html>
